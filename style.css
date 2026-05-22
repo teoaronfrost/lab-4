@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* header */
+header {
+    background: #2e7d32;
+    color: white;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+/* меню */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* секції */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* картинки */
+section img {
+    width: 60%;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+/* footer */
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
